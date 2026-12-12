@@ -18,5 +18,6 @@ I build practical web tools for real events, and embedded and graphics projects 
 ## University projects
 - **GUC Schedule Management** (Advanced Computer Lab, team) – role-based portal for term scheduling, student advising, requests and financial records (React, TypeScript, Node.js, MongoDB).
 - **2D OpenGL game** (Computer Graphics, team) – I led graphics and engine architecture: the renderer, shaders and texture loading (C++, OpenGL).
+- **Tomasulo simulator** (Microprocessors, team) – simulator of Tomasulo's algorithm for out-of-order instruction execution.
 - **Chromatic Ratio Regulator** (Embedded Systems Architecture) – factory-themed embedded systems project, built as a working breadboard prototype.
 - **[Campus Marketplace XSS fix](https://github.com/kareemroshdyy/Task-5.2)** – fixed stored XSS in a MERN app with DOMPurify and a Content Security Policy.
