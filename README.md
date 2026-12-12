@@ -10,6 +10,7 @@ I build practical web tools for real events, and embedded and graphics projects 
 
 ## Featured projects
 - **[tedxguc.org](https://tedxguc.org)** – the TEDxGUC website.
+- **SAO Portal** – web app for the GUC Student Activities Office: club bank accounts, paperwork with e-signatures, filled PDF forms and announcements, with role-based access (Node.js, SQLite).
 - **[REXCORDS](https://github.com/kareemroshdyy/rex)** – storefront site for my clothing brand.
 - **[Campus Marketplace XSS fix](https://github.com/kareemroshdyy/Task-5.2)** – fixed stored XSS in a MERN app with DOMPurify and a Content Security Policy.
 - **[Graduation gown and cap counter](https://github.com/kareemroshdyy/capsandgownscount)** – live stock tool used at GUC graduation.
