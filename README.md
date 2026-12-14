@@ -15,7 +15,7 @@ As Chairman of TEDxGUC I also build the club's software.
 - **[Ushers roles](https://github.com/kareemroshdyy/ushersroles)** – roster tool so each usher can find their roles on event day.
 
 ## Featured projects
-- **SAO Portal** (solo project, in progress, not launched yet) – web app I built on my own for the GUC Student Activities Office: club bank accounts, paperwork with e-signatures, filled PDF forms and announcements, with role-based access (Node.js, SQLite).
+- **[SAO Portal](https://github.com/kareemroshdyy/sao-portal)** (solo project, in progress, not launched yet) – web app I built on my own for the GUC Student Activities Office: club bank accounts, paperwork with e-signatures, filled PDF forms and announcements, with role-based access (Node.js, SQLite).
 - **[Graduation gown and cap counter](https://github.com/kareemroshdyy/capsandgownscount)** – live stock tool I built on my own to make the cap and gown hand-out at GUC graduation easier to run.
 - **[Campus Marketplace XSS fix](https://github.com/kareemroshdyy/Task-5.2)** – fixed stored XSS in a MERN app with DOMPurify and a Content Security Policy.
 
