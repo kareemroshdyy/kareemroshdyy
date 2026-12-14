@@ -4,15 +4,19 @@ Computer Engineering student at the German University in Cairo (GUC) and Chairma
 I build practical web tools for real events, and embedded and graphics projects for my degree.
 
 ## What I work with
-- **Web:** HTML, CSS, JavaScript, TypeScript, React, Node.js, Express, MongoDB, Tailwind
+- **Web:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, Supabase, PostgreSQL, Tailwind
 - **Embedded and graphics:** C, C++, microcontrollers, OpenGL
 - **Tools:** Git, Google Apps Script, Shopify
 
+## TEDxGUC tech
+As Chairman of TEDxGUC I also build the club's software.
+- **[TEDxGUC portal](https://github.com/kareemroshdyy/tedxguc-portal)** – the team portal and public site behind [tedxguc.org](https://tedxguc.org): invite-only GUC sign-in, events with registration, waitlist, QR tickets and check-in, tasks, meetings and attendance, recruitment, and a finance cashbook with approvals. Every permission is enforced in the database with row-level security (Next.js, TypeScript, Supabase, PostgreSQL).
+- **Event registration and door scanner** – registration site for TEDxGUC events: each attendee gets a QR ticket, and the gate team scans it to check them in (Node.js, Google Sheets).
+- **[Ushers roles](https://github.com/kareemroshdyy/ushersroles)** – roster tool so each usher can find their roles on event day.
+
 ## Featured projects
-- **[tedxguc.org](https://tedxguc.org)** – the TEDxGUC website.
 - **SAO Portal** (solo project, in progress, not launched yet) – web app I built on my own for the GUC Student Activities Office: club bank accounts, paperwork with e-signatures, filled PDF forms and announcements, with role-based access (Node.js, SQLite).
 - **[Graduation gown and cap counter](https://github.com/kareemroshdyy/capsandgownscount)** – live stock tool I built on my own to make the cap and gown hand-out at GUC graduation easier to run.
-- **[Ushers roles](https://github.com/kareemroshdyy/ushersroles)** – roster tool for event ushers.
 
 ## University projects
 - **GUC Schedule Management** (Advanced Computer Lab, team) – role-based portal for term scheduling, student advising, requests and financial records (React, TypeScript, Node.js, MongoDB).
