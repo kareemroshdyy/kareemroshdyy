@@ -20,7 +20,7 @@ As Chairman of TEDxGUC I also build the club's software.
 - **[Campus Marketplace XSS fix](https://github.com/kareemroshdyy/Task-5.2)** – fixed stored XSS in a MERN app with DOMPurify and a Content Security Policy.
 
 ## Group projects (university)
-- **GUC Schedule Management** (Advanced Computer Lab, team) – role-based portal for term scheduling, student advising, requests and financial records (React, TypeScript, Node.js, MongoDB).
-- **2D OpenGL game** (Computer Graphics, team) – I led graphics and engine architecture: the renderer, shaders and texture loading (C++, OpenGL).
-- **Tomasulo simulator** (Microprocessors, team) – simulator of Tomasulo's algorithm for out-of-order instruction execution.
+- **GUC Schedule Management** (Advanced Computer Lab, team) – role-based portal for term scheduling, student advising, requests and financial records. I took part in writing the project's requirements (React, TypeScript, Node.js, MongoDB).
+- **OpenGL game** (Computer Graphics, team) – I was Member 2 on the team (C++, OpenGL).
+- **Tomasulo simulator** (Microprocessors, team) – simulator of Tomasulo's algorithm for out-of-order instruction execution. I was Member 4 on the team.
 - **Chromatic Ratio Regulator** (Embedded Systems Architecture) – factory-themed embedded systems project, built as a working breadboard prototype.
