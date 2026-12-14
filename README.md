@@ -6,7 +6,7 @@ I build practical web tools for real events, and embedded and graphics projects 
 ## What I work with
 - **Web:** HTML, CSS, JavaScript, TypeScript, React, Node.js, Express, MongoDB, Tailwind
 - **Embedded and graphics:** C, C++, microcontrollers, OpenGL
-- **Tools:** Git, Google Apps Script, Supabase
+- **Tools:** Git, Google Apps Script, Shopify
 
 ## Featured projects
 - **[tedxguc.org](https://tedxguc.org)** – the TEDxGUC website.
