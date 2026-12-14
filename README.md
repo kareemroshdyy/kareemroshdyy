@@ -6,13 +6,12 @@ I build practical web tools for real events, and embedded and graphics projects 
 ## What I work with
 - **Web:** HTML, CSS, JavaScript, TypeScript, React, Node.js, Express, MongoDB, Tailwind
 - **Embedded and graphics:** C, C++, microcontrollers, OpenGL
-- **Tools:** Git, Google Apps Script, Shopify
+- **Tools:** Git, Google Apps Script, Supabase
 
 ## Featured projects
 - **[tedxguc.org](https://tedxguc.org)** – the TEDxGUC website.
-- **SAO Portal** (in progress, not launched yet) – web app for the GUC Student Activities Office: club bank accounts, paperwork with e-signatures, filled PDF forms and announcements, with role-based access (Node.js, SQLite).
-- **[REXCORDS](https://github.com/kareemroshdyy/rex)** – storefront site for my clothing brand.
-- **[Graduation gown and cap counter](https://github.com/kareemroshdyy/capsandgownscount)** – live stock tool used at GUC graduation.
+- **SAO Portal** (solo project, in progress, not launched yet) – web app I built on my own for the GUC Student Activities Office: club bank accounts, paperwork with e-signatures, filled PDF forms and announcements, with role-based access (Node.js, SQLite).
+- **[Graduation gown and cap counter](https://github.com/kareemroshdyy/capsandgownscount)** – live stock tool I built on my own to make the cap and gown hand-out at GUC graduation easier to run.
 - **[Ushers roles](https://github.com/kareemroshdyy/ushersroles)** – roster tool for event ushers.
 
 ## University projects
