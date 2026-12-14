@@ -21,6 +21,6 @@ As Chairman of TEDxGUC I also build the club's software.
 
 ## Group projects (university)
 - **GUC Schedule Management** (Advanced Computer Lab, team) – role-based portal for term scheduling, student advising, requests and financial records. I took part in writing the project's requirements (React, TypeScript, Node.js, MongoDB).
-- **OpenGL game** (Computer Graphics, team) – I was Member 2 on the team (C++, OpenGL).
-- **Tomasulo simulator** (Microprocessors, team) – simulator of Tomasulo's algorithm for out-of-order instruction execution. I was Member 4 on the team.
+- **OpenGL game** (Computer Graphics, team) – 2D game built in C++ with OpenGL.
+- **Tomasulo simulator** (Microprocessors, team) – simulator of Tomasulo's algorithm for out-of-order instruction execution (TypeScript). I built the branch handling and the regular pipeline: a 2-bit saturating-counter branch predictor with misprediction flush used in Tomasulo mode, and the full in-order 5-stage pipeline (IF, ID, EX, MEM, WB) with forwarding, written as pure functions that turn each cycle's state into the next.
 - **Chromatic Ratio Regulator** (Embedded Systems Architecture) – factory-themed embedded systems project, built as a working breadboard prototype.
